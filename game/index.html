@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geargarden Escape — a clockwork maze</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #f7ead0; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas {
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: auto;
+    display: block;
+    box-shadow: 0 12px 40px rgba(90, 70, 20, 0.25);
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Geargarden Escape maze game"></canvas>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
